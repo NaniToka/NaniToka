@@ -23,15 +23,15 @@ Cloud & GenAI Developer building production-oriented AI applications with Python
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=NaniToka&theme=github-dark&style=aura" width="100%" alt="Language Stack" />
+  <img src="./assets/languages.svg" width="100%" alt="Language Stack" />
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=NaniToka&theme=github-dark&style=aura" width="100%" alt="Profile Signal" />
+  <img src="./assets/stats.svg" width="100%" alt="Profile Signal" />
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=NaniToka&theme=github-dark&style=aura" width="100%" alt="Contribution Activity" />
+  <img src="./assets/activity.svg" width="100%" alt="Contribution Activity" />
 </p>
 
 ## 🛠️ Languages & Tools
