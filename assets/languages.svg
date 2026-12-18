@@ -53,7 +53,7 @@
     <rect x="28" y="26" width="804" height="226" rx="20" fill="rgba(8,8,12,0.5)" stroke="#58a6ff" stroke-opacity="0.48"/>
     
     <text x="46" y="61" font-size="27" font-weight="850" letter-spacing="-0.4" fill="#e6edf3">Language Stack</text>
-    <text x="48" y="84" font-size="13" font-weight="650" letter-spacing="1.1" fill="#8b949e">Repository-weighted across 33 repositories</text>
+    <text x="48" y="84" font-size="13" font-weight="650" letter-spacing="1.1" fill="#8b949e">Repository-weighted across 34 repositories</text>
     <text x="685" y="62" font-size="14" font-weight="750" fill="#58a6ff">&gt; stack.scan</text>
     <text class="cursor-p" x="786" y="62" font-size="14" font-weight="850" fill="#58a6ff">_</text>
     
